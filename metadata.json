@@ -1,0 +1,6 @@
+{
+  "name": "Szablon i Kreator CV HTML",
+  "description": "Interaktywny kreator i szablon eleganckiego CV w czystym HTML i CSS, gotowy do pobrania jako pojedynczy plik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
